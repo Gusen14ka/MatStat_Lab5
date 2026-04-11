@@ -19,7 +19,7 @@ def ellipse_points_manual(mx, my, sx, sy, rho, C=4.0, num=400):
     lambda1 = 0.5 * (sx**2 + sy**2 + term)
     lambda2 = 0.5 * (sx**2 + sy**2 - term)
 
-    # 3. Полуоси (ИСПРАВЛЕНО: умножение вместо деления)
+    # 3. Полуоси 
     # Длина полуоси пропорциональна среднеквадратическому отклонению вдоль оси
     a = np.sqrt(C * lambda1) 
     b = np.sqrt(C * lambda2)
@@ -40,7 +40,7 @@ def ellipse_points_manual(mx, my, sx, sy, rho, C=4.0, num=400):
     return x, y
 
 
-def plot_scatter_with_ellipse(data, rho: int = None, C=5, title=""):
+def plot_scatter_with_ellipse(data, rho: float | None = None, C=5, title=""):
     x = data[:, 0]
     y = data[:, 1]
 
